@@ -1,0 +1,168 @@
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "valid", "valid", "default", "testcases/valid/smoke.spl", "results/smoke"]
+"valid","valid","default","true","false","true","0","0","true","results/smoke/examples/valid_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "valid", "valid", "bail", "testcases/valid/smoke.spl", "results/smoke"]
+"valid","valid","bail","true","false","true","0","0","true","results/smoke/examples/valid_bail.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "A1", "A", "default", "testcases/invalid/A1.spl", "results/smoke"]
+"A1","A","default","true","false","true","0","1","true","results/smoke/examples/A1_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "A1", "A", "bail", "testcases/invalid/A1.spl", "results/smoke"]
+"A1","A","bail","false","true","false","0","0","false","results/smoke/examples/A1_bail.tree.txt","ParseCancellationException","Cancellation at line 3, column 0"
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "A1", "control", "default", "testcases/valid/A1.spl", "results/controls"]
+"A1","control","default","true","false","true","0","0","true","results/controls/examples/A1_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "A1", "control", "bail", "testcases/valid/A1.spl", "results/controls"]
+"A1","control","bail","true","false","true","0","0","true","results/controls/examples/A1_bail.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "A2", "control", "default", "testcases/valid/A2.spl", "results/controls"]
+"A2","control","default","true","false","true","0","0","true","results/controls/examples/A2_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "A2", "control", "bail", "testcases/valid/A2.spl", "results/controls"]
+"A2","control","bail","true","false","true","0","0","true","results/controls/examples/A2_bail.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "A3", "control", "default", "testcases/valid/A3.spl", "results/controls"]
+"A3","control","default","true","false","true","0","0","true","results/controls/examples/A3_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "A3", "control", "bail", "testcases/valid/A3.spl", "results/controls"]
+"A3","control","bail","true","false","true","0","0","true","results/controls/examples/A3_bail.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "A4", "control", "default", "testcases/valid/A4.spl", "results/controls"]
+"A4","control","default","true","false","true","0","0","true","results/controls/examples/A4_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "A4", "control", "bail", "testcases/valid/A4.spl", "results/controls"]
+"A4","control","bail","true","false","true","0","0","true","results/controls/examples/A4_bail.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "B1", "control", "default", "testcases/valid/B1.spl", "results/controls"]
+"B1","control","default","true","false","true","0","0","true","results/controls/examples/B1_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "B1", "control", "bail", "testcases/valid/B1.spl", "results/controls"]
+"B1","control","bail","true","false","true","0","0","true","results/controls/examples/B1_bail.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "B2", "control", "default", "testcases/valid/B2.spl", "results/controls"]
+"B2","control","default","true","false","true","0","0","true","results/controls/examples/B2_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "B2", "control", "bail", "testcases/valid/B2.spl", "results/controls"]
+"B2","control","bail","true","false","true","0","0","true","results/controls/examples/B2_bail.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "B3", "control", "default", "testcases/valid/B3.spl", "results/controls"]
+"B3","control","default","true","false","true","0","0","true","results/controls/examples/B3_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "B3", "control", "bail", "testcases/valid/B3.spl", "results/controls"]
+"B3","control","bail","true","false","true","0","0","true","results/controls/examples/B3_bail.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "B4", "control", "default", "testcases/valid/B4.spl", "results/controls"]
+"B4","control","default","true","false","true","0","0","true","results/controls/examples/B4_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "B4", "control", "bail", "testcases/valid/B4.spl", "results/controls"]
+"B4","control","bail","true","false","true","0","0","true","results/controls/examples/B4_bail.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "C1", "control", "default", "testcases/valid/C1.spl", "results/controls"]
+"C1","control","default","true","false","true","0","0","true","results/controls/examples/C1_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "C1", "control", "bail", "testcases/valid/C1.spl", "results/controls"]
+"C1","control","bail","true","false","true","0","0","true","results/controls/examples/C1_bail.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "C2", "control", "default", "testcases/valid/C2.spl", "results/controls"]
+"C2","control","default","true","false","true","0","0","true","results/controls/examples/C2_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "C2", "control", "bail", "testcases/valid/C2.spl", "results/controls"]
+"C2","control","bail","true","false","true","0","0","true","results/controls/examples/C2_bail.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "C3", "control", "default", "testcases/valid/C3.spl", "results/controls"]
+"C3","control","default","true","false","true","0","0","true","results/controls/examples/C3_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "C3", "control", "bail", "testcases/valid/C3.spl", "results/controls"]
+"C3","control","bail","true","false","true","0","0","true","results/controls/examples/C3_bail.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "C4", "control", "default", "testcases/valid/C4.spl", "results/controls"]
+"C4","control","default","true","false","true","0","0","true","results/controls/examples/C4_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "C4", "control", "bail", "testcases/valid/C4.spl", "results/controls"]
+"C4","control","bail","true","false","true","0","0","true","results/controls/examples/C4_bail.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "D1", "control", "default", "testcases/valid/D1.spl", "results/controls"]
+"D1","control","default","true","false","true","0","0","true","results/controls/examples/D1_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "D1", "control", "bail", "testcases/valid/D1.spl", "results/controls"]
+"D1","control","bail","true","false","true","0","0","true","results/controls/examples/D1_bail.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "D2", "control", "default", "testcases/valid/D2.spl", "results/controls"]
+"D2","control","default","true","false","true","0","0","true","results/controls/examples/D2_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "D2", "control", "bail", "testcases/valid/D2.spl", "results/controls"]
+"D2","control","bail","true","false","true","0","0","true","results/controls/examples/D2_bail.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "D3", "control", "default", "testcases/valid/D3.spl", "results/controls"]
+"D3","control","default","true","false","true","0","0","true","results/controls/examples/D3_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "D3", "control", "bail", "testcases/valid/D3.spl", "results/controls"]
+"D3","control","bail","true","false","true","0","0","true","results/controls/examples/D3_bail.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "D4", "control", "default", "testcases/valid/D4.spl", "results/controls"]
+"D4","control","default","true","false","true","0","0","true","results/controls/examples/D4_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "D4", "control", "bail", "testcases/valid/D4.spl", "results/controls"]
+"D4","control","bail","true","false","true","0","0","true","results/controls/examples/D4_bail.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "E1", "control", "default", "testcases/valid/E1.spl", "results/controls"]
+"E1","control","default","true","false","true","0","0","true","results/controls/examples/E1_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "E1", "control", "bail", "testcases/valid/E1.spl", "results/controls"]
+"E1","control","bail","true","false","true","0","0","true","results/controls/examples/E1_bail.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "E2", "control", "default", "testcases/valid/E2.spl", "results/controls"]
+"E2","control","default","true","false","true","0","0","true","results/controls/examples/E2_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "E2", "control", "bail", "testcases/valid/E2.spl", "results/controls"]
+"E2","control","bail","true","false","true","0","0","true","results/controls/examples/E2_bail.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "E3", "control", "default", "testcases/valid/E3.spl", "results/controls"]
+"E3","control","default","true","false","true","0","0","true","results/controls/examples/E3_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "E3", "control", "bail", "testcases/valid/E3.spl", "results/controls"]
+"E3","control","bail","true","false","true","0","0","true","results/controls/examples/E3_bail.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "E4", "control", "default", "testcases/valid/E4.spl", "results/controls"]
+"E4","control","default","true","false","true","0","0","true","results/controls/examples/E4_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "E4", "control", "bail", "testcases/valid/E4.spl", "results/controls"]
+"E4","control","bail","true","false","true","0","0","true","results/controls/examples/E4_bail.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "A1", "A", "default", "testcases/invalid/A1.spl", "results"]
+"A1","A","default","true","false","true","0","1","true","results/examples/A1_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "A1", "A", "bail", "testcases/invalid/A1.spl", "results"]
+"A1","A","bail","false","true","false","0","0","false","results/examples/A1_bail.tree.txt","ParseCancellationException","Cancellation at line 3, column 0"
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "A2", "A", "default", "testcases/invalid/A2.spl", "results"]
+"A2","A","default","true","false","true","0","1","true","results/examples/A2_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "A2", "A", "bail", "testcases/invalid/A2.spl", "results"]
+"A2","A","bail","false","true","false","0","0","false","results/examples/A2_bail.tree.txt","ParseCancellationException","Cancellation at line 3, column 10"
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "A3", "A", "default", "testcases/invalid/A3.spl", "results"]
+"A3","A","default","true","false","true","0","1","true","results/examples/A3_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "A3", "A", "bail", "testcases/invalid/A3.spl", "results"]
+"A3","A","bail","false","true","false","0","0","false","results/examples/A3_bail.tree.txt","ParseCancellationException","Cancellation at line 2, column 7"
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "A4", "A", "default", "testcases/invalid/A4.spl", "results"]
+"A4","A","default","true","false","true","0","1","true","results/examples/A4_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "A4", "A", "bail", "testcases/invalid/A4.spl", "results"]
+"A4","A","bail","false","true","false","0","0","false","results/examples/A4_bail.tree.txt","ParseCancellationException","Cancellation at line 3, column 3"
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "B1", "B", "default", "testcases/invalid/B1.spl", "results"]
+"B1","B","default","true","false","true","0","1","true","results/examples/B1_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "B1", "B", "bail", "testcases/invalid/B1.spl", "results"]
+"B1","B","bail","false","true","false","0","0","false","results/examples/B1_bail.tree.txt","ParseCancellationException","Cancellation at line 2, column 10"
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "B2", "B", "default", "testcases/invalid/B2.spl", "results"]
+"B2","B","default","true","false","true","0","1","true","results/examples/B2_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "B2", "B", "bail", "testcases/invalid/B2.spl", "results"]
+"B2","B","bail","false","true","false","0","1","false","results/examples/B2_bail.tree.txt","ParseCancellationException","Cancellation at line 3, column 4"
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "B3", "B", "default", "testcases/invalid/B3.spl", "results"]
+"B3","B","default","true","false","true","0","1","true","results/examples/B3_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "B3", "B", "bail", "testcases/invalid/B3.spl", "results"]
+"B3","B","bail","false","true","false","0","0","false","results/examples/B3_bail.tree.txt","ParseCancellationException","Cancellation at line 2, column 4"
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "B4", "B", "default", "testcases/invalid/B4.spl", "results"]
+"B4","B","default","true","false","true","0","1","true","results/examples/B4_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "B4", "B", "bail", "testcases/invalid/B4.spl", "results"]
+"B4","B","bail","false","true","false","0","0","false","results/examples/B4_bail.tree.txt","ParseCancellationException","Cancellation at line 2, column 8"
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "C1", "C", "default", "testcases/invalid/C1.spl", "results"]
+"C1","C","default","true","false","true","0","1","true","results/examples/C1_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "C1", "C", "bail", "testcases/invalid/C1.spl", "results"]
+"C1","C","bail","false","true","false","0","1","false","results/examples/C1_bail.tree.txt","ParseCancellationException","Cancellation at line 3, column 8"
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "C2", "C", "default", "testcases/invalid/C2.spl", "results"]
+"C2","C","default","true","false","true","0","1","true","results/examples/C2_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "C2", "C", "bail", "testcases/invalid/C2.spl", "results"]
+"C2","C","bail","false","true","false","0","1","false","results/examples/C2_bail.tree.txt","ParseCancellationException","Cancellation at line 3, column 5"
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "C3", "C", "default", "testcases/invalid/C3.spl", "results"]
+"C3","C","default","true","false","true","0","1","true","results/examples/C3_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "C3", "C", "bail", "testcases/invalid/C3.spl", "results"]
+"C3","C","bail","false","true","false","0","1","false","results/examples/C3_bail.tree.txt","ParseCancellationException","Cancellation at line 3, column 2"
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "C4", "C", "default", "testcases/invalid/C4.spl", "results"]
+"C4","C","default","true","false","true","0","1","true","results/examples/C4_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "C4", "C", "bail", "testcases/invalid/C4.spl", "results"]
+"C4","C","bail","false","true","false","0","1","false","results/examples/C4_bail.tree.txt","ParseCancellationException","Cancellation at line 3, column 4"
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "D1", "D", "default", "testcases/invalid/D1.spl", "results"]
+"D1","D","default","true","false","true","0","1","true","results/examples/D1_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "D1", "D", "bail", "testcases/invalid/D1.spl", "results"]
+"D1","D","bail","false","true","false","0","0","false","results/examples/D1_bail.tree.txt","ParseCancellationException","Cancellation at line 3, column 6"
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "D2", "D", "default", "testcases/invalid/D2.spl", "results"]
+"D2","D","default","true","false","true","0","1","true","results/examples/D2_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "D2", "D", "bail", "testcases/invalid/D2.spl", "results"]
+"D2","D","bail","false","true","false","0","0","false","results/examples/D2_bail.tree.txt","ParseCancellationException","Cancellation at line 3, column 3"
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "D3", "D", "default", "testcases/invalid/D3.spl", "results"]
+"D3","D","default","true","false","true","0","5","false","results/examples/D3_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "D3", "D", "bail", "testcases/invalid/D3.spl", "results"]
+"D3","D","bail","false","true","false","0","0","false","results/examples/D3_bail.tree.txt","ParseCancellationException","Cancellation at line 3, column 9"
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "D4", "D", "default", "testcases/invalid/D4.spl", "results"]
+"D4","D","default","true","false","true","0","1","true","results/examples/D4_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "D4", "D", "bail", "testcases/invalid/D4.spl", "results"]
+"D4","D","bail","false","true","false","0","0","false","results/examples/D4_bail.tree.txt","ParseCancellationException","Cancellation at line 4, column 0"
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "E1", "E", "default", "testcases/invalid/E1.spl", "results"]
+"E1","E","default","true","false","true","0","2","true","results/examples/E1_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "E1", "E", "bail", "testcases/invalid/E1.spl", "results"]
+"E1","E","bail","false","true","false","0","0","false","results/examples/E1_bail.tree.txt","ParseCancellationException","Cancellation at line 3, column 0"
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "E2", "E", "default", "testcases/invalid/E2.spl", "results"]
+"E2","E","default","true","false","true","0","2","true","results/examples/E2_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "E2", "E", "bail", "testcases/invalid/E2.spl", "results"]
+"E2","E","bail","false","true","false","0","1","false","results/examples/E2_bail.tree.txt","ParseCancellationException","Cancellation at line 3, column 4"
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "E3", "E", "default", "testcases/invalid/E3.spl", "results"]
+"E3","E","default","true","false","true","0","2","true","results/examples/E3_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "E3", "E", "bail", "testcases/invalid/E3.spl", "results"]
+"E3","E","bail","false","true","false","0","0","false","results/examples/E3_bail.tree.txt","ParseCancellationException","Cancellation at line 2, column 7"
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "E4", "E", "default", "testcases/invalid/E4.spl", "results"]
+"E4","E","default","true","false","true","0","2","true","results/examples/E4_default.tree.txt","",""
+["java", "-cp", "build/classes:libs/antlr-4.13.2-complete.jar", "RecoveryExperiment", "E4", "E", "bail", "testcases/invalid/E4.spl", "results"]
+"E4","E","bail","false","true","false","0","0","false","results/examples/E4_bail.tree.txt","ParseCancellationException","Cancellation at line 3, column 6"

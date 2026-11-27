@@ -1,0 +1,1 @@
+PASS: category counts, unique runs, diagnostic counts independently reconciled, summary recomputed, all trees, controls/smoke, exact rerun equality, grammar identity, git status unchanged, report table and sections.

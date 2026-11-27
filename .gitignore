@@ -1,0 +1,19 @@
+# Reports, manuscript tables/cases, writing snapshots and review documents.
+/experiment/error-recovery/report/
+
+# Regenerable compilation outputs and Python caches.
+/experiment/error-recovery/build/
+__pycache__/
+*.py[cod]
+
+# Local editor configuration and operating-system metadata.
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Keep experiment source, grammar, scripts, testcases, manifest, local ANTLR
+# dependency, README/environment documentation and measured results versioned.

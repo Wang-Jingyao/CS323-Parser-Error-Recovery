@@ -1,0 +1,41 @@
+case_id,category,strategy,parser_returned,aborted,consumed_eof,lexer_error_count,parser_error_count,post_error_construct_found,parse_tree_file,exception_type,notes
+A1,A,default,true,false,true,0,1,true,results/examples/A1_default.tree.txt,,
+A1,A,bail,false,true,false,0,0,false,results/examples/A1_bail.tree.txt,ParseCancellationException,"Cancellation at line 3, column 0"
+A2,A,default,true,false,true,0,1,true,results/examples/A2_default.tree.txt,,
+A2,A,bail,false,true,false,0,0,false,results/examples/A2_bail.tree.txt,ParseCancellationException,"Cancellation at line 3, column 10"
+A3,A,default,true,false,true,0,1,true,results/examples/A3_default.tree.txt,,
+A3,A,bail,false,true,false,0,0,false,results/examples/A3_bail.tree.txt,ParseCancellationException,"Cancellation at line 2, column 7"
+A4,A,default,true,false,true,0,1,true,results/examples/A4_default.tree.txt,,
+A4,A,bail,false,true,false,0,0,false,results/examples/A4_bail.tree.txt,ParseCancellationException,"Cancellation at line 3, column 3"
+B1,B,default,true,false,true,0,1,true,results/examples/B1_default.tree.txt,,
+B1,B,bail,false,true,false,0,0,false,results/examples/B1_bail.tree.txt,ParseCancellationException,"Cancellation at line 2, column 10"
+B2,B,default,true,false,true,0,1,true,results/examples/B2_default.tree.txt,,
+B2,B,bail,false,true,false,0,1,false,results/examples/B2_bail.tree.txt,ParseCancellationException,"Cancellation at line 3, column 4"
+B3,B,default,true,false,true,0,1,true,results/examples/B3_default.tree.txt,,
+B3,B,bail,false,true,false,0,0,false,results/examples/B3_bail.tree.txt,ParseCancellationException,"Cancellation at line 2, column 4"
+B4,B,default,true,false,true,0,1,true,results/examples/B4_default.tree.txt,,
+B4,B,bail,false,true,false,0,0,false,results/examples/B4_bail.tree.txt,ParseCancellationException,"Cancellation at line 2, column 8"
+C1,C,default,true,false,true,0,1,true,results/examples/C1_default.tree.txt,,
+C1,C,bail,false,true,false,0,1,false,results/examples/C1_bail.tree.txt,ParseCancellationException,"Cancellation at line 3, column 8"
+C2,C,default,true,false,true,0,1,true,results/examples/C2_default.tree.txt,,
+C2,C,bail,false,true,false,0,1,false,results/examples/C2_bail.tree.txt,ParseCancellationException,"Cancellation at line 3, column 5"
+C3,C,default,true,false,true,0,1,true,results/examples/C3_default.tree.txt,,
+C3,C,bail,false,true,false,0,1,false,results/examples/C3_bail.tree.txt,ParseCancellationException,"Cancellation at line 3, column 2"
+C4,C,default,true,false,true,0,1,true,results/examples/C4_default.tree.txt,,
+C4,C,bail,false,true,false,0,1,false,results/examples/C4_bail.tree.txt,ParseCancellationException,"Cancellation at line 3, column 4"
+D1,D,default,true,false,true,0,1,true,results/examples/D1_default.tree.txt,,
+D1,D,bail,false,true,false,0,0,false,results/examples/D1_bail.tree.txt,ParseCancellationException,"Cancellation at line 3, column 6"
+D2,D,default,true,false,true,0,1,true,results/examples/D2_default.tree.txt,,
+D2,D,bail,false,true,false,0,0,false,results/examples/D2_bail.tree.txt,ParseCancellationException,"Cancellation at line 3, column 3"
+D3,D,default,true,false,true,0,5,false,results/examples/D3_default.tree.txt,,
+D3,D,bail,false,true,false,0,0,false,results/examples/D3_bail.tree.txt,ParseCancellationException,"Cancellation at line 3, column 9"
+D4,D,default,true,false,true,0,1,true,results/examples/D4_default.tree.txt,,
+D4,D,bail,false,true,false,0,0,false,results/examples/D4_bail.tree.txt,ParseCancellationException,"Cancellation at line 4, column 0"
+E1,E,default,true,false,true,0,2,true,results/examples/E1_default.tree.txt,,
+E1,E,bail,false,true,false,0,0,false,results/examples/E1_bail.tree.txt,ParseCancellationException,"Cancellation at line 3, column 0"
+E2,E,default,true,false,true,0,2,true,results/examples/E2_default.tree.txt,,
+E2,E,bail,false,true,false,0,1,false,results/examples/E2_bail.tree.txt,ParseCancellationException,"Cancellation at line 3, column 4"
+E3,E,default,true,false,true,0,2,true,results/examples/E3_default.tree.txt,,
+E3,E,bail,false,true,false,0,0,false,results/examples/E3_bail.tree.txt,ParseCancellationException,"Cancellation at line 2, column 7"
+E4,E,default,true,false,true,0,2,true,results/examples/E4_default.tree.txt,,
+E4,E,bail,false,true,false,0,0,false,results/examples/E4_bail.tree.txt,ParseCancellationException,"Cancellation at line 3, column 6"
