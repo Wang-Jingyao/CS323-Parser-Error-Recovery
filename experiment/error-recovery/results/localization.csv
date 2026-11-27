@@ -1,0 +1,35 @@
+case_id,strategy,source,line,column,message,nearest_fault_line_distance,within_one_line
+A1,default,parser,3,0,missing ';' at 'x',1,True
+A2,default,parser,3,10,missing ')' at ';',0,True
+A3,default,parser,2,7,missing ']' at ';',0,True
+A4,default,parser,3,3,missing '(' at 'x',0,True
+B1,default,parser,2,10,"extraneous input ';' expecting {'int', 'struct', 'return', 'if', 'while', '+', '-', '!', '(', '{', '}', Number, Identifier}",0,True
+B2,default,parser,3,4,"extraneous input ',' expecting {'+', '-', '!', '(', Number, Identifier}",0,True
+B2,bail,parser,3,4,"no viable alternative at input ','",0,True
+B3,default,parser,2,4,extraneous input 'int' expecting Identifier,0,True
+B4,default,parser,2,8,"extraneous input ']' expecting {'=', ';'}",0,True
+C1,default,parser,3,8,"mismatched input ';' expecting {'+', '-', '!', '(', Number, Identifier}",0,True
+C1,bail,parser,3,8,no viable alternative at input ';',0,True
+C2,default,parser,3,5,"mismatched input ')' expecting {'+', '-', '!', '(', Number, Identifier}",0,True
+C2,bail,parser,3,5,no viable alternative at input ')',0,True
+C3,default,parser,3,2,"mismatched input ']' expecting {'+', '-', '!', '(', Number, Identifier}",0,True
+C3,bail,parser,3,2,no viable alternative at input ']',0,True
+C4,default,parser,3,4,"extraneous input '*' expecting {'+', '-', '!', '(', Number, Identifier}",0,True
+C4,bail,parser,3,4,no viable alternative at input '*',0,True
+D1,default,parser,3,6,"mismatched input ']' expecting {'<=', '>=', '==', '!=', '&&', '||', '=', '+', '-', '*', '/', '%', '^', '<', '>', '.', ')', '['}",0,True
+D2,default,parser,3,3,"mismatched input ')' expecting {'<=', '>=', '==', '!=', '&&', '||', '=', '+', '-', '*', '/', '%', '^', '<', '>', '.', '[', ']'}",0,True
+D3,default,parser,3,9,"extraneous input ']' expecting {'int', 'struct', 'return', 'if', 'while', '+', '-', '!', '(', '{', '}', Number, Identifier}",0,True
+D3,default,parser,6,12,"mismatched input '(' expecting {'=', ';'}",3,False
+D3,default,parser,6,13,"mismatched input ')' expecting {'+', '-', '!', '(', Number, Identifier}",3,False
+D3,default,parser,6,15,missing ';' at '{',3,False
+D3,default,parser,7,0,"extraneous input '<EOF>' expecting {'int', 'struct', 'return', 'if', 'while', '+', '-', '!', '(', '{', '}', Number, Identifier}",4,False
+D4,default,parser,4,0,"extraneous input 'return' expecting {<EOF>, 'int', 'struct'}",1,True
+E1,default,parser,3,0,missing ';' at 'x',0,True
+E1,default,parser,3,8,"mismatched input ';' expecting {'+', '-', '!', '(', Number, Identifier}",0,True
+E2,default,parser,3,4,"extraneous input ',' expecting {'+', '-', '!', '(', Number, Identifier}",0,True
+E2,default,parser,4,4,"extraneous input '*' expecting {'+', '-', '!', '(', Number, Identifier}",0,True
+E2,bail,parser,3,4,"no viable alternative at input ','",0,True
+E3,default,parser,2,7,missing ']' at ';',0,True
+E3,default,parser,3,2,"mismatched input ']' expecting {'+', '-', '!', '(', Number, Identifier}",0,True
+E4,default,parser,3,6,"mismatched input ']' expecting {'<=', '>=', '==', '!=', '&&', '||', '=', '+', '-', '*', '/', '%', '^', '<', '>', '.', ')', '['}",0,True
+E4,default,parser,4,8,"mismatched input ';' expecting {'+', '-', '!', '(', Number, Identifier}",0,True

@@ -1,0 +1,21 @@
+case_id,category,source_file,description,expected_error_lines,post_error_construct,notes
+A1,A,testcases/invalid/A1.spl,Delete local declaration semicolon,2,int sentinel() { return 777; },Valid control: testcases/valid/A1.spl; program/block/statement/expression rules; line-based fault annotation
+A2,A,testcases/invalid/A2.spl,Delete closing expression parenthesis,3,int sentinel() { return 777; },Valid control: testcases/valid/A2.spl; program/block/statement/expression rules; line-based fault annotation
+A3,A,testcases/invalid/A3.spl,Delete array declaration closing bracket,2,int sentinel() { return 777; },Valid control: testcases/valid/A3.spl; program/block/statement/expression rules; line-based fault annotation
+A4,A,testcases/invalid/A4.spl,Delete if opening parenthesis,3,int sentinel() { return 777; },Valid control: testcases/valid/A4.spl; program/block/statement/expression rules; line-based fault annotation
+B1,B,testcases/invalid/B1.spl,Insert extra semicolon,2,int sentinel() { return 777; },Valid control: testcases/valid/B1.spl; program/block/statement/expression rules; line-based fault annotation
+B2,B,testcases/invalid/B2.spl,Insert comma before operand,3,int sentinel() { return 777; },Valid control: testcases/valid/B2.spl; program/block/statement/expression rules; line-based fault annotation
+B3,B,testcases/invalid/B3.spl,Duplicate type keyword,2,int sentinel() { return 777; },Valid control: testcases/valid/B3.spl; program/block/statement/expression rules; line-based fault annotation
+B4,B,testcases/invalid/B4.spl,Insert extra closing bracket,2,int sentinel() { return 777; },Valid control: testcases/valid/B4.spl; program/block/statement/expression rules; line-based fault annotation
+C1,C,testcases/invalid/C1.spl,Delete right multiplication operand,3,int sentinel() { return 777; },Valid control: testcases/valid/C1.spl; program/block/statement/expression rules; line-based fault annotation
+C2,C,testcases/invalid/C2.spl,Empty parenthesized expression,3,int sentinel() { return 777; },Valid control: testcases/valid/C2.spl; program/block/statement/expression rules; line-based fault annotation
+C3,C,testcases/invalid/C3.spl,Empty array index,3,int sentinel() { return 777; },Valid control: testcases/valid/C3.spl; program/block/statement/expression rules; line-based fault annotation
+C4,C,testcases/invalid/C4.spl,Invalid unary multiplication,3,int sentinel() { return 777; },Valid control: testcases/valid/C4.spl; program/block/statement/expression rules; line-based fault annotation
+D1,D,testcases/invalid/D1.spl,Replace closing parenthesis with bracket,3,int sentinel() { return 777; },Valid control: testcases/valid/D1.spl; program/block/statement/expression rules; line-based fault annotation
+D2,D,testcases/invalid/D2.spl,Replace index bracket with parenthesis,3,int sentinel() { return 777; },Valid control: testcases/valid/D2.spl; program/block/statement/expression rules; line-based fault annotation
+D3,D,testcases/invalid/D3.spl,Replace inner block closing brace with bracket,3,int sentinel() { return 777; },Valid control: testcases/valid/D3.spl; program/block/statement/expression rules; line-based fault annotation
+D4,D,testcases/invalid/D4.spl,Remove inner block opening brace,3,int sentinel() { return 777; },Valid control: testcases/valid/D4.spl; program/block/statement/expression rules; line-based fault annotation
+E1,E,testcases/invalid/E1.spl,Missing declaration semicolon and missing operand,2;3,int sentinel() { return 777; },Valid control: testcases/valid/E1.spl; program/block/statement/expression rules; line-based fault annotation
+E2,E,testcases/invalid/E2.spl,Extra comma and invalid unary multiplication,3;4,int sentinel() { return 777; },Valid control: testcases/valid/E2.spl; program/block/statement/expression rules; line-based fault annotation
+E3,E,testcases/invalid/E3.spl,Missing declaration bracket and empty index,2;3,int sentinel() { return 777; },Valid control: testcases/valid/E3.spl; program/block/statement/expression rules; line-based fault annotation
+E4,E,testcases/invalid/E4.spl,Delimiter mismatch and missing operand,3;4,int sentinel() { return 777; },Valid control: testcases/valid/E4.spl; program/block/statement/expression rules; line-based fault annotation

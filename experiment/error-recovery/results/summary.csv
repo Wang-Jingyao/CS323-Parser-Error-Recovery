@@ -1,0 +1,11 @@
+category,strategy,runs,returned,aborted,eof,preserved,unknown,lexer_diagnostics,parser_diagnostics,localized_diagnostics,diagnostic_denominator
+A,default,4,4,0,4,4,0,0,4,4,4
+A,bail,4,0,4,0,0,0,0,0,0,0
+B,default,4,4,0,4,4,0,0,4,4,4
+B,bail,4,0,4,0,0,0,0,1,1,1
+C,default,4,4,0,4,4,0,0,4,4,4
+C,bail,4,0,4,0,0,0,0,4,4,4
+D,default,4,4,0,4,3,0,0,8,4,8
+D,bail,4,0,4,0,0,0,0,0,0,0
+E,default,4,4,0,4,4,0,0,8,8,8
+E,bail,4,0,4,0,0,0,0,1,1,1

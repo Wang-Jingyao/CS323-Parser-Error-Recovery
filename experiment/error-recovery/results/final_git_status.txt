@@ -1,0 +1,12 @@
+ M Makefile
+ D libs/.gitkeep
+ M src/main/java/impl/SemanticAnalyzer.java
+ M src/main/java/impl/symbol/FunctionSymbol.java
+ M src/main/java/impl/symbol/GlobalScope.java
+ M src/main/java/impl/symbol/Scope.java
+ M src/main/java/impl/type/StructType.java
+?? .vscode/
+?? bin/
+?? libs/antlr-4.13.2-complete.jar
+?? src/main/java/generated/
+?? target/

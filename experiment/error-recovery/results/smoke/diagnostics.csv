@@ -1,0 +1,2 @@
+case_id,strategy,source,line,column,message
+"A1","default","parser","3","0","missing ';' at 'x'"

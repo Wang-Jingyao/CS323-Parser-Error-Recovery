@@ -1,0 +1,5 @@
+case_id,category,strategy,parser_returned,aborted,consumed_eof,lexer_error_count,parser_error_count,post_error_construct_found,parse_tree_file,exception_type,notes
+valid,valid,default,true,false,true,0,0,true,results/smoke/examples/valid_default.tree.txt,,
+valid,valid,bail,true,false,true,0,0,true,results/smoke/examples/valid_bail.tree.txt,,
+A1,A,default,true,false,true,0,1,true,results/smoke/examples/A1_default.tree.txt,,
+A1,A,bail,false,true,false,0,0,false,results/smoke/examples/A1_bail.tree.txt,ParseCancellationException,"Cancellation at line 3, column 0"
